@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.1] - 2026-12-21
+
+- Attribution listeners also receive organic installs (`matched = false`).
+
 ## [0.4.0] - 2026-12-21
 
 - `Colada.setUser` accepts optional `name`, `email` and `phoneNumber`.
