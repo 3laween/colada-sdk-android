@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.4.1] - 2026-12-21
+
+- Attribution listeners also receive organic installs (`matched = false`).
+- Attribution fixes for apps that initialize the SDK after their first screen opens.
+
 ## [0.4.0] - 2026-12-21
 
 - `Colada.setUser` accepts optional `name`, `email` and `phoneNumber`.
