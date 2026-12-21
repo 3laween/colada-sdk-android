@@ -15,7 +15,7 @@
 
 ## [0.2.2] - 2026-09-28
 
-- The SDK uses `https://api-ksa.coladaapp.io`. No integration change.
+- Maintenance release.
 
 ## [0.1.1] - 2026-08-15
 
