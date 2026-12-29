@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.3] - 2026-12-28
+
+- Bug fixes and stability improvements.
+
 ## [0.4.2] - 2026-12-22
 
 - Bug fixes and stability improvements.
